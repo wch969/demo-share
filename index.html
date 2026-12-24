@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>APP图标素材</title>
+  <meta name="description" content="浏览卓汇和 S86 的一级、二级图标，单张下载原尺寸透明 PNG，或多选打包下载。" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    (() => {
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches;
+      try {
+        const theme = localStorage.getItem('ui-icons:theme');
+        if (theme === 'light' || theme === 'dark') dark = theme === 'dark';
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <script type="module" crossorigin src="./index-Bqlha5M7.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-J8zSRD8E.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
